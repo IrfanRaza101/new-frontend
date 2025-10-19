@@ -1,0 +1,65 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="blogBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#f0f9ff;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#blogBg2)"/>
+  
+  <!-- Health Monitoring Dashboard -->
+  <rect x="40" y="40" width="320" height="220" rx="15" fill="url(#cardBg2)" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Dashboard Header -->
+  <rect x="60" y="60" width="280" height="35" rx="8" fill="#0ea5e9" opacity="0.1"/>
+  <text x="75" y="75" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0369a1">Health Monitoring Dashboard</text>
+  <text x="75" y="88" font-family="Arial, sans-serif" font-size="10" fill="#64748b">Real-time AI Health Tracking</text>
+  
+  <!-- Heart Rate Monitor -->
+  <rect x="70" y="110" width="120" height="60" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+  <text x="80" y="125" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#dc2626">Heart Rate</text>
+  <text x="80" y="145" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#dc2626">72 BPM</text>
+  <path d="M80 155 L85 150 L90 160 L95 140 L100 165 L105 145 L110 155" stroke="#dc2626" stroke-width="2" fill="none"/>
+  
+  <!-- Blood Pressure -->
+  <rect x="210" y="110" width="120" height="60" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="220" y="125" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#16a34a">Blood Pressure</text>
+  <text x="220" y="145" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#16a34a">120/80</text>
+  <text x="220" y="160" font-family="Arial, sans-serif" font-size="8" fill="#16a34a">Normal Range</text>
+  
+  <!-- Activity Level -->
+  <rect x="70" y="185" width="120" height="60" rx="8" fill="#fefbeb" stroke="#fde68a" stroke-width="1"/>
+  <text x="80" y="200" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#d97706">Activity Level</text>
+  <circle cx="130" cy="220" r="15" fill="#f59e0b" opacity="0.3"/>
+  <text x="130" y="225" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#d97706" text-anchor="middle">85%</text>
+  
+  <!-- Sleep Quality -->
+  <rect x="210" y="185" width="120" height="60" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+  <text x="220" y="200" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#374151">Sleep Quality</text>
+  <text x="220" y="220" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151">8.2 hrs</text>
+  <text x="220" y="235" font-family="Arial, sans-serif" font-size="8" fill="#6b7280">Excellent</text>
+  
+  <!-- AI Analysis Indicator -->
+  <circle cx="350" cy="70" r="12" fill="#8b5cf6"/>
+  <text x="350" y="75" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">AI</text>
+  
+  <!-- Floating Health Icons -->
+  <g opacity="0.2">
+    <!-- Heartbeat -->
+    <path d="M20 150 L25 145 L30 155 L35 135 L40 160 L45 140 L50 150" stroke="#dc2626" stroke-width="3" fill="none"/>
+    
+    <!-- Medical Cross -->
+    <rect x="360" y="200" width="20" height="60" fill="#10b981"/>
+    <rect x="350" y="220" width="40" height="20" fill="#10b981"/>
+    
+    <!-- Stethoscope -->
+    <circle cx="30" cy="250" r="12" fill="#3b82f6"/>
+    <path d="M18 262 Q18 275, 30 285 Q42 275, 42 262" stroke="#3b82f6" stroke-width="4" fill="none"/>
+  </g>
+</svg>

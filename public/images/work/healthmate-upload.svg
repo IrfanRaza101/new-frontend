@@ -1,0 +1,39 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="uploadBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bfdbfe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="200" fill="url(#uploadBg)" rx="12"/>
+  
+  <!-- Upload area -->
+  <g transform="translate(150, 100)">
+    <!-- Dashed border -->
+    <rect x="-80" y="-60" width="160" height="120" rx="8" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,4"/>
+    
+    <!-- Upload icon -->
+    <g transform="translate(0, -20)">
+      <rect x="-15" y="-10" width="30" height="20" rx="3" fill="white" stroke="#3b82f6" stroke-width="2"/>
+      <path d="M0 -25 L-8 -15 L-3 -15 L-3 -5 L3 -5 L3 -15 L8 -15 Z" fill="#3b82f6"/>
+    </g>
+    
+    <!-- Medical report -->
+    <g transform="translate(-30, 10)">
+      <rect x="0" y="0" width="60" height="40" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+      <rect x="5" y="5" width="50" height="4" fill="#3b82f6"/>
+      <rect x="5" y="12" width="35" height="2" fill="#6b7280"/>
+      <rect x="5" y="17" width="40" height="2" fill="#6b7280"/>
+      <rect x="5" y="22" width="30" height="2" fill="#6b7280"/>
+      <rect x="5" y="30" width="50" height="4" fill="#10b981"/>
+    </g>
+    
+    <!-- Upload text -->
+    <text x="0" y="35" text-anchor="middle" fill="#3b82f6" font-size="12" font-weight="bold">Upload Report</text>
+  </g>
+  
+  <!-- Floating elements -->
+  <circle cx="50" cy="50" r="3" fill="#3b82f6" opacity="0.4"/>
+  <circle cx="250" cy="150" r="2" fill="#10b981" opacity="0.4"/>
+</svg>

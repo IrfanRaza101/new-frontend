@@ -1,0 +1,90 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8E6C9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skinGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFDBCB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFCC9A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="150" cy="150" r="150" fill="url(#bgGradient3)"/>
+  
+  <!-- Professional Background Circle -->
+  <circle cx="150" cy="150" r="120" fill="white" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Head -->
+  <circle cx="150" cy="100" r="35" fill="url(#skinGradient3)"/>
+  
+  <!-- Hair -->
+  <path d="M115 85 Q150 65, 185 85 Q185 75, 180 70 Q150 50, 120 70 Q115 75, 115 85" fill="#2E7D32"/>
+  
+  <!-- Eyes -->
+  <circle cx="140" cy="95" r="3" fill="#333"/>
+  <circle cx="160" cy="95" r="3" fill="#333"/>
+  
+  <!-- Eyebrows -->
+  <path d="M135 88 Q140 86, 145 88" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  <path d="M155 88 Q160 86, 165 88" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  
+  <!-- Nose -->
+  <ellipse cx="150" cy="105" rx="2" ry="4" fill="#FFCC9A"/>
+  
+  <!-- Mouth -->
+  <path d="M145 115 Q150 120, 155 115" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Body -->
+  <rect x="125" y="135" width="50" height="80" rx="10" fill="#4CAF50"/>
+  
+  <!-- White Coat -->
+  <rect x="120" y="140" width="60" height="75" rx="8" fill="white" stroke="#E0E0E0"/>
+  
+  <!-- Coat Buttons -->
+  <circle cx="150" cy="155" r="2" fill="#4CAF50"/>
+  <circle cx="150" cy="170" r="2" fill="#4CAF50"/>
+  <circle cx="150" cy="185" r="2" fill="#4CAF50"/>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="160" rx="8" ry="25" fill="url(#skinGradient3)"/>
+  <ellipse cx="190" cy="160" rx="8" ry="25" fill="url(#skinGradient3)"/>
+  
+  <!-- Hands -->
+  <circle cx="110" cy="185" r="8" fill="url(#skinGradient3)"/>
+  <circle cx="190" cy="185" r="8" fill="url(#skinGradient3)"/>
+  
+  <!-- Medical Chart in hand -->
+  <rect x="100" y="175" width="20" height="25" rx="2" fill="white" stroke="#333"/>
+  <line x1="103" y1="180" x2="117" y2="180" stroke="#333" stroke-width="1"/>
+  <line x1="103" y1="184" x2="115" y2="184" stroke="#333" stroke-width="1"/>
+  <line x1="103" y1="188" x2="117" y2="188" stroke="#333" stroke-width="1"/>
+  <line x1="103" y1="192" x2="112" y2="192" stroke="#333" stroke-width="1"/>
+  <line x1="103" y1="196" x2="117" y2="196" stroke="#333" stroke-width="1"/>
+  
+  <!-- Pen in other hand -->
+  <rect x="185" y="175" width="2" height="15" fill="#333"/>
+  <circle cx="186" cy="175" r="1" fill="#4CAF50"/>
+  
+  <!-- Medical Badge -->
+  <rect x="125" y="145" width="15" height="8" rx="2" fill="#4CAF50"/>
+  <text x="132.5" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="white" font-weight="bold">MD</text>
+  
+  <!-- Medical Cross -->
+  <rect x="200" y="115" width="20" height="20" fill="#F44336"/>
+  <rect x="205" y="110" width="10" height="30" fill="white"/>
+  <rect x="195" y="120" width="30" height="10" fill="white"/>
+  
+  <!-- Health monitoring device -->
+  <rect x="75" y="120" width="25" height="15" rx="3" fill="#333"/>
+  <rect x="77" y="122" width="21" height="11" rx="2" fill="#4CAF50"/>
+  <path d="M80 128 L85 125 L90 130 L95 122" stroke="white" stroke-width="2" fill="none"/>
+  
+  <!-- Professional Title Background -->
+  <rect x="50" y="230" width="200" height="40" rx="20" fill="rgba(76, 175, 80, 0.1)"/>
+  
+  <!-- Title Text -->
+  <text x="150" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#388E3C" font-weight="bold">Dr. Health Analyst</text>
+  <text x="150" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">Medical Consultant</text>
+</svg>

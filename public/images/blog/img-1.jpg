@@ -1,0 +1,49 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="blogBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#blogBg1)"/>
+  
+  <!-- Medical Report Card -->
+  <rect x="50" y="50" width="300" height="200" rx="15" fill="url(#cardBg1)" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Report Header -->
+  <rect x="70" y="70" width="260" height="40" rx="8" fill="#3b82f6" opacity="0.1"/>
+  <text x="85" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e40af">AI Medical Analysis</text>
+  <text x="85" y="100" font-family="Arial, sans-serif" font-size="10" fill="#64748b">Powered by HealthMate</text>
+  
+  <!-- Report Lines -->
+  <rect x="85" y="130" width="200" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="85" y="145" width="180" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="85" y="160" width="220" height="6" rx="3" fill="#e2e8f0"/>
+  
+  <!-- Health Metrics -->
+  <circle cx="120" cy="200" r="20" fill="#10b981" opacity="0.2"/>
+  <text x="120" y="205" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#059669" text-anchor="middle">95%</text>
+  
+  <circle cx="180" cy="200" r="20" fill="#f59e0b" opacity="0.2"/>
+  <text x="180" y="205" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#d97706" text-anchor="middle">Normal</text>
+  
+  <circle cx="240" cy="200" r="20" fill="#3b82f6" opacity="0.2"/>
+  <text x="240" y="205" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#2563eb" text-anchor="middle">Good</text>
+  
+  <!-- AI Badge -->
+  <rect x="280" y="220" width="50" height="20" rx="10" fill="#8b5cf6"/>
+  <text x="305" y="232" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">AI</text>
+  
+  <!-- Floating Medical Icons -->
+  <g opacity="0.3">
+    <path d="M30 30 C25 25, 20 25, 20 35 C20 45, 30 55, 30 55 C30 55, 40 45, 40 35 C40 25, 35 25, 30 30 Z" fill="white"/>
+    <circle cx="370" cy="40" r="8" fill="white"/>
+    <path d="M362 48 Q362 55, 370 60 Q378 55, 378 48" stroke="white" stroke-width="2" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,157 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardiacGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ee5a52;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4757;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c44569;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ecgGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34d399;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="analysisGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="40" cy="40" r="35" fill="url(#cardiacGradient)" filter="url(#glow)"/>
+  
+  <!-- Main heart -->
+  <g transform="translate(30, 25)">
+    <!-- Heart shape -->
+    <path d="M10 5 C10 2, 15 2, 15 5 C15 2, 20 2, 20 5 C20 10, 15 18, 10 18 C5 18, 0 10, 0 5 C0 2, 5 2, 5 5 Z" 
+          fill="url(#heartGradient)" 
+          filter="url(#glow)">
+      <animateTransform attributeName="transform" 
+                        type="scale" 
+                        values="1;1.1;1" 
+                        dur="1.2s" 
+                        repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Heart chambers -->
+    <ellipse cx="7" cy="8" rx="3" ry="4" fill="rgba(255,255,255,0.2)"/>
+    <ellipse cx="13" cy="8" rx="3" ry="4" fill="rgba(255,255,255,0.2)"/>
+    
+    <!-- Heart valves -->
+    <circle cx="7" cy="12" r="1" fill="rgba(255,255,255,0.4)"/>
+    <circle cx="13" cy="12" r="1" fill="rgba(255,255,255,0.4)"/>
+    
+    <!-- Blood flow animation -->
+    <circle cx="10" cy="6" r="1" fill="rgba(255,255,255,0.8)">
+      <animate attributeName="cy" values="6;12;6" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- ECG Monitor -->
+  <g transform="translate(10, 50)">
+    <!-- Monitor background -->
+    <rect x="0" y="0" width="60" height="20" rx="3" fill="rgba(255,255,255,0.95)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    
+    <!-- Monitor screen -->
+    <rect x="2" y="2" width="56" height="16" rx="2" fill="rgba(16, 185, 129, 0.1)"/>
+    
+    <!-- ECG grid -->
+    <defs>
+      <pattern id="grid" width="4" height="4" patternUnits="userSpaceOnUse">
+        <path d="M 4 0 L 0 0 0 4" fill="none" stroke="rgba(16, 185, 129, 0.2)" stroke-width="0.5"/>
+      </pattern>
+    </defs>
+    <rect x="2" y="2" width="56" height="16" fill="url(#grid)"/>
+    
+    <!-- ECG waveform -->
+    <path d="M5 10 L10 10 L12 5 L14 15 L16 8 L18 12 L20 10 L25 10 L27 5 L29 15 L31 8 L33 12 L35 10 L40 10 L42 5 L44 15 L46 8 L48 12 L50 10 L55 10" 
+          fill="none" 
+          stroke="url(#ecgGradient)" 
+          stroke-width="2" 
+          stroke-linecap="round">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Heart rate display -->
+    <text x="50" y="8" fill="#10b981" font-size="6" font-weight="bold" font-family="Arial, sans-serif">72</text>
+    <text x="50" y="14" fill="#10b981" font-size="3" font-family="Arial, sans-serif">BPM</text>
+  </g>
+  
+  <!-- AI Analysis Panel -->
+  <g transform="translate(55, 15)">
+    <!-- Analysis panel -->
+    <rect x="0" y="0" width="20" height="25" rx="3" fill="rgba(255,255,255,0.9)" stroke="rgba(102, 126, 234, 0.3)" stroke-width="1"/>
+    
+    <!-- AI badge -->
+    <rect x="2" y="2" width="16" height="4" rx="2" fill="url(#analysisGradient)"/>
+    <text x="10" y="5" text-anchor="middle" fill="white" font-size="3" font-weight="bold" font-family="Arial, sans-serif">AI ANALYSIS</text>
+    
+    <!-- Analysis results -->
+    <g transform="translate(3, 8)">
+      <!-- Normal rhythm indicator -->
+      <circle cx="2" cy="2" r="1.5" fill="#10b981"/>
+      <text x="5" y="3" fill="#10b981" font-size="2.5" font-family="Arial, sans-serif">Normal Rhythm</text>
+      
+      <!-- Blood pressure -->
+      <circle cx="2" cy="6" r="1.5" fill="#f59e0b"/>
+      <text x="5" y="7" fill="#f59e0b" font-size="2.5" font-family="Arial, sans-serif">BP: 120/80</text>
+      
+      <!-- Risk assessment -->
+      <circle cx="2" cy="10" r="1.5" fill="#10b981"/>
+      <text x="5" y="11" fill="#10b981" font-size="2.5" font-family="Arial, sans-serif">Low Risk</text>
+      
+      <!-- Recommendation -->
+      <rect x="0" y="13" width="14" height="6" rx="1" fill="rgba(16, 185, 129, 0.1)" stroke="#10b981" stroke-width="0.5"/>
+      <text x="7" y="15.5" text-anchor="middle" fill="#10b981" font-size="2" font-family="Arial, sans-serif">Continue</text>
+      <text x="7" y="17.5" text-anchor="middle" fill="#10b981" font-size="2" font-family="Arial, sans-serif">Monitoring</text>
+    </g>
+  </g>
+  
+  <!-- Cardiac sensors -->
+  <g transform="translate(15, 25)">
+    <!-- Sensor 1 -->
+    <circle cx="0" cy="0" r="3" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Sensor 2 -->
+    <circle cx="8" cy="5" r="3" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="1"/>
+    <circle cx="8" cy="5" r="1" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    
+    <!-- Sensor 3 -->
+    <circle cx="0" cy="10" r="3" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="1"/>
+    <circle cx="0" cy="10" r="1" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    
+    <!-- Connection lines -->
+    <path d="M0 0 L8 5 L0 10" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1" stroke-dasharray="2,2">
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Pulse waves -->
+  <g transform="translate(40, 40)">
+    <circle cx="0" cy="0" r="25" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1">
+      <animate attributeName="r" values="25;30;25" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.05;0.2" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="0" cy="0" r="20" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1">
+      <animate attributeName="r" values="20;25;20" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
+      <animate attributeName="opacity" values="0.3;0.05;0.3" dur="1.2s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+  </g>
+</svg>

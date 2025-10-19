@@ -1,0 +1,86 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8E6C9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9C27B0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#673AB7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient3)"/>
+  
+  <!-- Main Container -->
+  <rect x="40" y="40" width="320" height="220" rx="15" fill="white" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="50" y="50" width="300" height="35" rx="8" fill="#4CAF50"/>
+  <text x="200" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white" font-weight="bold">Neural Network Analysis</text>
+  
+  <!-- AI Brain -->
+  <circle cx="120" cy="140" r="35" fill="url(#brainGradient)"/>
+  
+  <!-- Brain Neural Network -->
+  <circle cx="110" cy="130" r="3" fill="white"/>
+  <circle cx="130" cy="125" r="3" fill="white"/>
+  <circle cx="125" cy="145" r="3" fill="white"/>
+  <circle cx="105" cy="150" r="3" fill="white"/>
+  <circle cx="135" cy="155" r="3" fill="white"/>
+  
+  <!-- Neural Connections -->
+  <line x1="110" y1="130" x2="130" y2="125" stroke="white" stroke-width="1"/>
+  <line x1="130" y1="125" x2="125" y2="145" stroke="white" stroke-width="1"/>
+  <line x1="125" y1="145" x2="105" y2="150" stroke="white" stroke-width="1"/>
+  <line x1="105" y1="150" x2="135" y2="155" stroke="white" stroke-width="1"/>
+  <line x1="110" y1="130" x2="125" y2="145" stroke="white" stroke-width="1"/>
+  
+  <!-- Analysis Results Panel -->
+  <rect x="180" y="110" width="160" height="100" rx="8" fill="#F5F5F5" stroke="#E0E0E0"/>
+  
+  <!-- MRI Scan Representation -->
+  <rect x="190" y="120" width="60" height="60" rx="5" fill="#263238"/>
+  <ellipse cx="220" cy="150" rx="20" ry="25" fill="#757575"/>
+  <ellipse cx="220" cy="150" rx="15" ry="20" fill="#BDBDBD"/>
+  <ellipse cx="220" cy="150" rx="10" ry="15" fill="#E0E0E0"/>
+  
+  <!-- Analysis Text -->
+  <text x="260" y="130" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="bold">Brain Scan</text>
+  <text x="260" y="145" font-family="Arial, sans-serif" font-size="9" fill="#666">Normal Structure</text>
+  <text x="260" y="160" font-family="Arial, sans-serif" font-size="9" fill="#666">No Anomalies</text>
+  <text x="260" y="175" font-family="Arial, sans-serif" font-size="9" fill="#4CAF50" font-weight="bold">AI Confidence: 98%</text>
+  
+  <!-- Processing Indicators -->
+  <rect x="190" y="190" width="40" height="8" rx="4" fill="#E0E0E0"/>
+  <rect x="190" y="190" width="35" height="8" rx="4" fill="#4CAF50"/>
+  <text x="240" y="197" font-family="Arial, sans-serif" font-size="8" fill="#333">Processing Complete</text>
+  
+  <!-- Medical Professional -->
+  <circle cx="80" cy="200" r="15" fill="#FFDBCB"/>
+  <rect x="70" y="215" width="20" height="30" fill="#2196F3"/>
+  <rect x="65" y="220" width="10" height="20" fill="#FFDBCB"/>
+  <rect x="85" y="220" width="10" height="20" fill="#FFDBCB"/>
+  
+  <!-- Clipboard -->
+  <rect x="95" y="210" width="15" height="20" fill="#FFF"/>
+  <rect x="95" y="210" width="15" height="3" fill="#757575"/>
+  <line x1="98" y1="215" x2="107" y2="215" stroke="#333" stroke-width="1"/>
+  <line x1="98" y1="218" x2="107" y2="218" stroke="#333" stroke-width="1"/>
+  <line x1="98" y1="221" x2="107" y2="221" stroke="#333" stroke-width="1"/>
+  
+  <!-- Data Flow -->
+  <path d="M155 140 Q170 135, 180 140" stroke="#9C27B0" stroke-width="2" fill="none" stroke-dasharray="3,3">
+    <animate attributeName="stroke-dashoffset" values="0;6" dur="1s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Status Indicators -->
+  <circle cx="320" cy="120" r="5" fill="#4CAF50"/>
+  <text x="330" y="125" font-family="Arial, sans-serif" font-size="8" fill="#4CAF50">Active</text>
+  
+  <!-- Medical Cross -->
+  <rect x="350" y="180" width="20" height="20" fill="#F44336"/>
+  <rect x="355" y="175" width="10" height="30" fill="white"/>
+  <rect x="345" y="185" width="30" height="10" fill="white"/>
+</svg>

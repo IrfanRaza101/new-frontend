@@ -1,0 +1,88 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F3E5F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E1BEE7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skinGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFDBCB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFCC9A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="150" cy="150" r="150" fill="url(#bgGradient2)"/>
+  
+  <!-- Professional Background Circle -->
+  <circle cx="150" cy="150" r="120" fill="white" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Head -->
+  <circle cx="150" cy="100" r="35" fill="url(#skinGradient2)"/>
+  
+  <!-- Hair (Female style) -->
+  <path d="M115 80 Q150 60, 185 80 Q190 85, 185 95 Q180 100, 175 95 Q170 90, 165 95 Q160 100, 155 95 Q150 90, 145 95 Q140 100, 135 95 Q130 90, 125 95 Q120 100, 115 95 Q110 85, 115 80" fill="#8D6E63"/>
+  
+  <!-- Eyes -->
+  <circle cx="140" cy="95" r="3" fill="#333"/>
+  <circle cx="160" cy="95" r="3" fill="#333"/>
+  
+  <!-- Eyelashes -->
+  <path d="M137 92 L139 90" stroke="#333" stroke-width="1"/>
+  <path d="M141 90 L143 92" stroke="#333" stroke-width="1"/>
+  <path d="M157 92 L159 90" stroke="#333" stroke-width="1"/>
+  <path d="M161 90 L163 92" stroke="#333" stroke-width="1"/>
+  
+  <!-- Nose -->
+  <ellipse cx="150" cy="105" rx="2" ry="4" fill="#FFCC9A"/>
+  
+  <!-- Mouth -->
+  <path d="M145 115 Q150 120, 155 115" stroke="#E91E63" stroke-width="2" fill="none"/>
+  
+  <!-- Body -->
+  <rect x="125" y="135" width="50" height="80" rx="10" fill="#9C27B0"/>
+  
+  <!-- White Coat -->
+  <rect x="120" y="140" width="60" height="75" rx="8" fill="white" stroke="#E0E0E0"/>
+  
+  <!-- Coat Buttons -->
+  <circle cx="150" cy="155" r="2" fill="#9C27B0"/>
+  <circle cx="150" cy="170" r="2" fill="#9C27B0"/>
+  <circle cx="150" cy="185" r="2" fill="#9C27B0"/>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="160" rx="8" ry="25" fill="url(#skinGradient2)"/>
+  <ellipse cx="190" cy="160" rx="8" ry="25" fill="url(#skinGradient2)"/>
+  
+  <!-- Hands -->
+  <circle cx="110" cy="185" r="8" fill="url(#skinGradient2)"/>
+  <circle cx="190" cy="185" r="8" fill="url(#skinGradient2)"/>
+  
+  <!-- Laptop in hands -->
+  <rect x="100" y="175" width="25" height="18" rx="2" fill="#333"/>
+  <rect x="102" y="177" width="21" height="14" rx="1" fill="#1976D2"/>
+  
+  <!-- Code on laptop screen -->
+  <line x1="104" y1="180" x2="115" y2="180" stroke="white" stroke-width="1"/>
+  <line x1="104" y1="183" x2="120" y2="183" stroke="white" stroke-width="1"/>
+  <line x1="104" y1="186" x2="110" y2="186" stroke="white" stroke-width="1"/>
+  <line x1="104" y1="189" x2="118" y2="189" stroke="white" stroke-width="1"/>
+  
+  <!-- Medical Badge -->
+  <rect x="125" y="145" width="15" height="8" rx="2" fill="#9C27B0"/>
+  <text x="132.5" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="white" font-weight="bold">ML</text>
+  
+  <!-- Data visualization floating -->
+  <circle cx="200" cy="120" r="15" fill="rgba(156, 39, 176, 0.2)"/>
+  <rect x="192" y="112" width="16" height="16" fill="none" stroke="#9C27B0" stroke-width="1"/>
+  <line x1="194" y1="126" x2="196" y2="120" stroke="#9C27B0" stroke-width="2"/>
+  <line x1="196" y1="120" x2="200" y2="118" stroke="#9C27B0" stroke-width="2"/>
+  <line x1="200" y1="118" x2="204" y2="122" stroke="#9C27B0" stroke-width="2"/>
+  <line x1="204" y1="122" x2="206" y2="116" stroke="#9C27B0" stroke-width="2"/>
+  
+  <!-- Professional Title Background -->
+  <rect x="50" y="230" width="200" height="40" rx="20" fill="rgba(156, 39, 176, 0.1)"/>
+  
+  <!-- Title Text -->
+  <text x="150" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7B1FA2" font-weight="bold">Dr. Data Scientist</text>
+  <text x="150" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">ML Engineer</text>
+</svg>

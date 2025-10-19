@@ -1,0 +1,147 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="recoveryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#56ab2f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a8e6cf;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34d399;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="personGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="40" cy="40" r="35" fill="url(#recoveryGradient)" filter="url(#glow)"/>
+  
+  <!-- Person figure in recovery -->
+  <g transform="translate(20, 15)">
+    <!-- Head -->
+    <circle cx="20" cy="10" r="6" fill="rgba(255,255,255,0.95)"/>
+    
+    <!-- Body -->
+    <ellipse cx="20" cy="25" rx="7" ry="10" fill="rgba(255,255,255,0.9)"/>
+    
+    <!-- Arms (one raised showing strength) -->
+    <ellipse cx="12" cy="20" rx="3" ry="7" fill="rgba(255,255,255,0.85)" transform="rotate(-30 12 20)"/>
+    <ellipse cx="28" cy="18" rx="3" ry="7" fill="rgba(255,255,255,0.85)" transform="rotate(45 28 18)"/>
+    
+    <!-- Legs -->
+    <ellipse cx="16" cy="40" rx="3" ry="8" fill="rgba(255,255,255,0.85)"/>
+    <ellipse cx="24" cy="40" rx="3" ry="8" fill="rgba(255,255,255,0.85)"/>
+    
+    <!-- Recovery bandage/support -->
+    <rect x="17" y="22" width="6" height="3" rx="1" fill="rgba(16, 185, 129, 0.3)" stroke="#10b981" stroke-width="1"/>
+  </g>
+  
+  <!-- Progress tracking chart -->
+  <g transform="translate(50, 20)">
+    <!-- Chart background -->
+    <rect x="0" y="0" width="25" height="20" rx="3" fill="rgba(255,255,255,0.95)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    
+    <!-- Chart title -->
+    <text x="12.5" y="4" text-anchor="middle" fill="#56ab2f" font-size="3" font-weight="bold" font-family="Arial, sans-serif">RECOVERY</text>
+    
+    <!-- Progress bars -->
+    <g transform="translate(2, 6)">
+      <!-- Week 1 -->
+      <rect x="0" y="0" width="21" height="2" rx="1" fill="rgba(16, 185, 129, 0.2)"/>
+      <rect x="0" y="0" width="8" height="2" rx="1" fill="url(#progressGradient)"/>
+      <text x="22" y="1.5" fill="#56ab2f" font-size="2" font-family="Arial, sans-serif">40%</text>
+      
+      <!-- Week 2 -->
+      <rect x="0" y="3" width="21" height="2" rx="1" fill="rgba(16, 185, 129, 0.2)"/>
+      <rect x="0" y="3" width="14" height="2" rx="1" fill="url(#progressGradient)"/>
+      <text x="22" y="4.5" fill="#56ab2f" font-size="2" font-family="Arial, sans-serif">70%</text>
+      
+      <!-- Week 3 -->
+      <rect x="0" y="6" width="21" height="2" rx="1" fill="rgba(16, 185, 129, 0.2)"/>
+      <rect x="0" y="6" width="19" height="2" rx="1" fill="url(#progressGradient)"/>
+      <text x="22" y="7.5" fill="#56ab2f" font-size="2" font-family="Arial, sans-serif">90%</text>
+      
+      <!-- Current week (animated) -->
+      <rect x="0" y="9" width="21" height="2" rx="1" fill="rgba(16, 185, 129, 0.2)"/>
+      <rect x="0" y="9" width="21" height="2" rx="1" fill="url(#progressGradient)">
+        <animate attributeName="width" values="0;21;21" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="22" y="10.5" fill="#10b981" font-size="2" font-weight="bold" font-family="Arial, sans-serif">100%</text>
+    </g>
+  </g>
+  
+  <!-- Health metrics dashboard -->
+  <g transform="translate(15, 50)">
+    <!-- Metrics background -->
+    <rect x="0" y="0" width="50" height="15" rx="3" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    
+    <!-- Metric 1: Heart Rate -->
+    <g transform="translate(3, 3)">
+      <circle cx="4" cy="4" r="3" fill="rgba(239, 68, 68, 0.2)" stroke="#ef4444" stroke-width="1"/>
+      <path d="M2 4 L3 4 L4 2 L5 6 L6 4 L7 4" fill="none" stroke="#ef4444" stroke-width="1" stroke-linecap="round"/>
+      <text x="4" y="10" text-anchor="middle" fill="#ef4444" font-size="2" font-family="Arial, sans-serif">HEART</text>
+    </g>
+    
+    <!-- Metric 2: Activity -->
+    <g transform="translate(18, 3)">
+      <circle cx="4" cy="4" r="3" fill="rgba(16, 185, 129, 0.2)" stroke="#10b981" stroke-width="1"/>
+      <rect x="2" y="5" width="1" height="2" fill="#10b981"/>
+      <rect x="3.5" y="4" width="1" height="3" fill="#10b981"/>
+      <rect x="5" y="3" width="1" height="4" fill="#10b981"/>
+      <text x="4" y="10" text-anchor="middle" fill="#10b981" font-size="2" font-family="Arial, sans-serif">ACTIVITY</text>
+    </g>
+    
+    <!-- Metric 3: Sleep -->
+    <g transform="translate(33, 3)">
+      <circle cx="4" cy="4" r="3" fill="rgba(99, 102, 241, 0.2)" stroke="#6366f1" stroke-width="1"/>
+      <path d="M2 4 C3 2, 5 2, 6 4 C5 6, 3 6, 2 4" fill="#6366f1"/>
+      <text x="4" y="10" text-anchor="middle" fill="#6366f1" font-size="2" font-family="Arial, sans-serif">SLEEP</text>
+    </g>
+  </g>
+  
+  <!-- AI tracking indicator -->
+  <g transform="translate(55, 50)">
+    <rect x="0" y="0" width="20" height="8" rx="4" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="10" y="5.5" text-anchor="middle" fill="white" font-size="4" font-weight="bold" font-family="Arial, sans-serif">AI TRACKING</text>
+    
+    <!-- Tracking pulse -->
+    <circle cx="2" cy="4" r="1" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Recovery milestone stars -->
+  <g transform="translate(25, 35)">
+    <!-- Star 1 -->
+    <path d="M5 0 L6 3 L10 3 L7 5 L8 8 L5 6 L2 8 L3 5 L0 3 L4 3 Z" fill="#fbbf24" transform="scale(0.6)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Star 2 -->
+    <path d="M15 0 L16 3 L20 3 L17 5 L18 8 L15 6 L12 8 L13 5 L10 3 L14 3 Z" fill="#fbbf24" transform="scale(0.6)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </path>
+    
+    <!-- Star 3 -->
+    <path d="M25 0 L26 3 L30 3 L27 5 L28 8 L25 6 L22 8 L23 5 L20 3 L24 3 Z" fill="#fbbf24" transform="scale(0.6)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" begin="1s"/>
+    </path>
+  </g>
+  
+  <!-- Recovery progress ring -->
+  <g transform="translate(40, 40)">
+    <circle cx="0" cy="0" r="32" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="32" fill="none" stroke="rgba(16, 185, 129, 0.5)" stroke-width="2" 
+            stroke-dasharray="201" stroke-dashoffset="50" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="201;50;50" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
